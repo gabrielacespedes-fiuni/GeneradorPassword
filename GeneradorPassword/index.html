@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeneradorPassword</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        
+            <h2>Generador de Password</h2>
+            <input type="text" id="password" name="password" value="Generar Contraseña"><br>
+            <div class="options">
+                <label>Tamaño de la Contraseña<input type="number" id="length" value="20" min="8" max="20"></label><br>
+                <label for="mayusculas">Se incluyen letras mayusculas</label>
+                <input type="checkbox" id="mayusculas" name="mayusculas" value="mayusculas"><br>
+                <label for="minusculas">Se incluyen letras minúsculas</label>
+                <input type="checkbox" id="minusculas" name="minusculas" value="minusculas"><br>
+                <label for="numeros">Se incluyen numeros</label>
+                <input type="checkbox" id="numeros" name="numeros" value="numeros"><br>
+                <label for="simbolos">Se incluyen simbolos</label>
+                <input type="checkbox" id="simbolos" name="simbolos" value="simbolos"><br>
+            </div>
+            <button>Generate Password</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
